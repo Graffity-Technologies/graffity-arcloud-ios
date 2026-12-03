@@ -19,8 +19,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "GraffityARCloudBinary",
-            url: "https://graffity-sdk-public.s3.ap-southeast-1.amazonaws.com/iOS/GraffityARCloud-5.9.1.xcframework.zip",
-            checksum: "fae685928d21c4af0f1fb5e3887ca7bbc8b3da2bdf12aa2b4b3afe82674d4bce"
+            url: "https://graffity-sdk-public.s3.ap-southeast-1.amazonaws.com/iOS/GraffityARCloud-5.10.0.xcframework.zip",
+            checksum: "04e5887297f3650e16401d7a5e01f2189ae4a90671c06b401fb8f139a4b42134"
         ),
         .target(
             name: "GraffityARCloud",
